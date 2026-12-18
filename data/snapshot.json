@@ -1,6 +1,6 @@
 {
   "country": "Switzerland",
-  "last_successful_refresh_utc": "2026-12-16T03:42:08+00:00",
+  "last_successful_refresh_utc": "2026-12-18T14:58:24+00:00",
   "series": {
     "gdp": {
       "title": "Real GDP growth",
@@ -8,7 +8,7 @@
       "frequency": "Annual",
       "source": "World Bank · World Development Indicators",
       "url": "https://api.worldbank.org/v2/country/CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2000:2026&per_page=200",
-      "source_release": "2026-11-11",
+      "source_release": "2026-12-16",
       "transformation": "Annual growth of constant-price GDP; World Development Indicators.",
       "observations": [
         {
@@ -124,112 +124,112 @@
       "frequency": "Annual",
       "source": "World Bank · World Development Indicators",
       "url": "https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2026&per_page=200",
-      "source_release": "2026-11-11",
+      "source_release": "2026-12-16",
       "transformation": "Annual rate based on the consumer price index; WDI.",
       "observations": [
         {
           "date": "2000",
-          "value": 1.55852919679008
+          "value": 1.55849652408196
         },
         {
           "date": "2001",
-          "value": 0.989020329832545
+          "value": 0.989013247283386
         },
         {
           "date": "2002",
-          "value": 0.642711506543277
+          "value": 0.642735772080317
         },
         {
           "date": "2003",
-          "value": 0.638272930887189
+          "value": 0.638264297280151
         },
         {
           "date": "2004",
-          "value": 0.802908730955226
+          "value": 0.802904593008251
         },
         {
           "date": "2005",
-          "value": 1.17195420333702
+          "value": 1.17195951764837
         },
         {
           "date": "2006",
-          "value": 1.05950928324804
+          "value": 1.05950837572564
         },
         {
           "date": "2007",
-          "value": 0.732350603122236
+          "value": 0.732326307216155
         },
         {
           "date": "2008",
-          "value": 2.42604117060157
+          "value": 2.42607116523424
         },
         {
           "date": "2009",
-          "value": -0.480481936423304
+          "value": -0.480487858889558
         },
         {
           "date": "2010",
-          "value": 0.688238707219974
+          "value": 0.688238045966575
         },
         {
           "date": "2011",
-          "value": 0.2313492076509
+          "value": 0.2313524334802
         },
         {
           "date": "2012",
-          "value": -0.692552018105163
+          "value": -0.692534033053601
         },
         {
           "date": "2013",
-          "value": -0.217323155115672
+          "value": -0.217326988175894
         },
         {
           "date": "2014",
-          "value": -0.0132025387515945
+          "value": -0.0132091170102619
         },
         {
           "date": "2015",
-          "value": -1.14390867228178
+          "value": -1.14392289307281
         },
         {
           "date": "2016",
-          "value": -0.434618664285814
+          "value": -0.434616105781423
         },
         {
           "date": "2017",
-          "value": 0.533787839825876
+          "value": 0.533796334842541
         },
         {
           "date": "2018",
-          "value": 0.936335464113572
+          "value": 0.936323103668617
         },
         {
           "date": "2019",
-          "value": 0.362886179940674
+          "value": 0.36288361040675
         },
         {
           "date": "2020",
-          "value": -0.725874933313402
+          "value": -0.725865212921784
         },
         {
           "date": "2021",
-          "value": 0.581814168489855
+          "value": 0.581814386976688
         },
         {
           "date": "2022",
-          "value": 2.83502798644451
+          "value": 2.83502066708128
         },
         {
           "date": "2023",
-          "value": 2.13540088016386
+          "value": 2.13540333280031
         },
         {
           "date": "2024",
-          "value": 1.06234041976594
+          "value": 1.06232153030217
         },
         {
           "date": "2025",
-          "value": 0.154376978290185
+          "value": 0.154399231062563
         }
       ],
       "latest_observation": "2025"
@@ -240,7 +240,7 @@
       "frequency": "Annual",
       "source": "World Bank · World Development Indicators",
       "url": "https://api.worldbank.org/v2/country/CHE/indicator/SL.UEM.TOTL.ZS?format=json&date=2000:2026&per_page=200",
-      "source_release": "2026-11-11",
+      "source_release": "2026-12-16",
       "transformation": "ILO-modeled unemployment, not the Swiss registered unemployment rate.",
       "observations": [
         {
@@ -356,7 +356,7 @@
       "frequency": "Annual",
       "source": "World Bank · World Development Indicators",
       "url": "https://api.worldbank.org/v2/country/CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2000:2026&per_page=200",
-      "source_release": "2026-11-11",
+      "source_release": "2026-12-16",
       "transformation": "Current account balance scaled by current-price GDP.",
       "observations": [
         {
@@ -453,15 +453,15 @@
         },
         {
           "date": "2023",
-          "value": 5.86347462172406
+          "value": 5.81661829737671
         },
         {
           "date": "2024",
-          "value": 8.88762829753526
+          "value": 9.31089293076132
         },
         {
           "date": "2025",
-          "value": 6.24639351116552
+          "value": 5.56829440717034
         }
       ],
       "latest_observation": "2025"
@@ -472,7 +472,7 @@
       "frequency": "Annual",
       "source": "World Bank · World Development Indicators",
       "url": "https://api.worldbank.org/v2/country/CHE/indicator/NE.EXP.GNFS.ZS?format=json&date=2000:2026&per_page=200",
-      "source_release": "2026-11-11",
+      "source_release": "2026-12-16",
       "transformation": "Exports relative to GDP; includes goods and services.",
       "observations": [
         {
@@ -28186,9 +28186,21 @@
         {
           "date": "2026-12-15",
           "value": 0.9321
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.9326
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.9302
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0.9293
         }
       ],
-      "latest_observation": "2026-12-15"
+      "latest_observation": "2026-12-18"
     },
     "usd_chf": {
       "title": "USD/CHF exchange rate",
@@ -55794,9 +55806,21 @@
         {
           "date": "2026-12-15",
           "value": 0.8684431
+        },
+        {
+          "date": "2026-12-16",
+          "value": 0.8712631
+        },
+        {
+          "date": "2026-12-17",
+          "value": 0.868453
+        },
+        {
+          "date": "2026-12-18",
+          "value": 0.8681801
         }
       ],
-      "latest_observation": "2026-12-15"
+      "latest_observation": "2026-12-18"
     }
   },
   "pipeline_version": 1
