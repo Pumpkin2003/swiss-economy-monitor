@@ -1,6 +1,6 @@
 {
   "country": "Switzerland",
-  "last_successful_refresh_utc": "2026-12-28T18:57:53+00:00",
+  "last_successful_refresh_utc": "2026-12-30T16:39:33+00:00",
   "series": {
     "gdp": {
       "title": "Real GDP growth",
@@ -28218,9 +28218,17 @@
         {
           "date": "2026-12-28",
           "value": 0.9237
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.9242
+        },
+        {
+          "date": "2026-12-30",
+          "value": 0.921
         }
       ],
-      "latest_observation": "2026-12-28"
+      "latest_observation": "2026-12-30"
     },
     "usd_chf": {
       "title": "USD/CHF exchange rate",
@@ -55858,9 +55866,17 @@
         {
           "date": "2026-12-28",
           "value": 0.8651307
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.8668167
+        },
+        {
+          "date": "2026-12-30",
+          "value": 0.8691139
         }
       ],
-      "latest_observation": "2026-12-28"
+      "latest_observation": "2026-12-30"
     }
   },
   "pipeline_version": 1
