@@ -1,13 +1,13 @@
 {
   "country": "Switzerland",
-  "last_successful_refresh_utc": "2026-12-31T16:21:14+00:00",
+  "last_successful_refresh_utc": "2027-01-01T16:37:55+00:00",
   "series": {
     "gdp": {
       "title": "Real GDP growth",
       "units": "% year over year",
       "frequency": "Annual",
       "source": "World Bank · World Development Indicators",
-      "url": "https://api.worldbank.org/v2/country/CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2000:2026&per_page=200",
+      "url": "https://api.worldbank.org/v2/country/CHE/indicator/NY.GDP.MKTP.KD.ZG?format=json&date=2000:2027&per_page=200",
       "source_release": "2026-12-16",
       "transformation": "Annual growth of constant-price GDP; World Development Indicators.",
       "observations": [
@@ -123,7 +123,7 @@
       "units": "% year over year",
       "frequency": "Annual",
       "source": "World Bank · World Development Indicators",
-      "url": "https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2026&per_page=200",
+      "url": "https://api.worldbank.org/v2/country/CHE/indicator/FP.CPI.TOTL.ZG?format=json&date=2000:2027&per_page=200",
       "source_release": "2026-12-16",
       "transformation": "Annual rate based on the consumer price index; WDI.",
       "observations": [
@@ -239,7 +239,7 @@
       "units": "% of labor force",
       "frequency": "Annual",
       "source": "World Bank · World Development Indicators",
-      "url": "https://api.worldbank.org/v2/country/CHE/indicator/SL.UEM.TOTL.ZS?format=json&date=2000:2026&per_page=200",
+      "url": "https://api.worldbank.org/v2/country/CHE/indicator/SL.UEM.TOTL.ZS?format=json&date=2000:2027&per_page=200",
       "source_release": "2026-12-16",
       "transformation": "ILO-modeled unemployment, not the Swiss registered unemployment rate.",
       "observations": [
@@ -355,7 +355,7 @@
       "units": "% of GDP",
       "frequency": "Annual",
       "source": "World Bank · World Development Indicators",
-      "url": "https://api.worldbank.org/v2/country/CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2000:2026&per_page=200",
+      "url": "https://api.worldbank.org/v2/country/CHE/indicator/BN.CAB.XOKA.GD.ZS?format=json&date=2000:2027&per_page=200",
       "source_release": "2026-12-16",
       "transformation": "Current account balance scaled by current-price GDP.",
       "observations": [
@@ -471,7 +471,7 @@
       "units": "% of GDP",
       "frequency": "Annual",
       "source": "World Bank · World Development Indicators",
-      "url": "https://api.worldbank.org/v2/country/CHE/indicator/NE.EXP.GNFS.ZS?format=json&date=2000:2026&per_page=200",
+      "url": "https://api.worldbank.org/v2/country/CHE/indicator/NE.EXP.GNFS.ZS?format=json&date=2000:2027&per_page=200",
       "source_release": "2026-12-16",
       "transformation": "Exports relative to GDP; includes goods and services.",
       "observations": [
